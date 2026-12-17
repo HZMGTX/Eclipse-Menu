@@ -138,6 +138,53 @@ namespace Eclipse.Patches.Menu
             }
         }
 
+        [HarmonyPatch(typeof(ArcadeMachine), "ArcadeGame_JoinGameData_RPC")]
+        public class ArcadeJoinGameData
+        {
+            public static bool Prefix(double anchorFrameTimestamp)
+            {
+                return !enabled || System.Math.Abs(PhotonNetwork.Time - anchorFrameTimestamp) <= 300.0;
+            }
+        }
+
+        [HarmonyPatch]
+        public class ProjectileImpactSpam
+        {
+            private const int MaxImpactsPerFrame = 2;
+            private static int impactFrame;
+            private static int impactsThisFrame;
+
+            public static IEnumerable<System.Reflection.MethodBase> TargetMethods()
+            {
+                foreach (string name in new[] { "OnCollisionEnter", "OnCollisionStay", "OnTriggerEnter", "SpawnImpactEffect" })
+                {
+                    System.Reflection.MethodBase method = AccessTools.Method(typeof(SlingshotProjectile), name);
+                    if (method != null)
+                        yield return method;
+                }
+            }
+
+            public static bool Prefix(SlingshotProjectile __instance, System.Reflection.MethodBase __originalMethod)
+            {
+                if (!enabled)
+                    return true;
+
+                if (__instance.particleLaunched && __instance.isDeactivating)
+                    return false;
+
+                if (__originalMethod.Name != "SpawnImpactEffect")
+                    return true;
+
+                if (impactFrame != Time.frameCount)
+                {
+                    impactFrame = Time.frameCount;
+                    impactsThisFrame = 0;
+                }
+
+                return ++impactsThisFrame <= MaxImpactsPerFrame;
+            }
+        }
+
         [HarmonyPatch(typeof(GorillaWrappedSerializer), nameof(GorillaWrappedSerializer.FailedToSpawn))]
         public class FailedToSpawn
         {
