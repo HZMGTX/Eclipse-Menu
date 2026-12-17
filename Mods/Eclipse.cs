@@ -49,6 +49,7 @@ namespace Eclipse.Mods
         public const string ToolsCategory = "Wrist Tools";
         public const string MotionCategory = "Space Movement";
         public const string GamesCategory = "Space Games";
+        public const string WinterCategory = "Cosmic Winter";
 
         /// <summary>Where the Eclipse website lives: downloads, every mod, themes and a preview of the menu.</summary>
         public const string Website = "https://www.menu.management/eclipse";

@@ -173,7 +173,7 @@ namespace Eclipse.Menu
             if (modOfTheDay == null || modOfTheDayDate != today)
             {
                 List<ButtonInfo> pool = new List<ButtonInfo>();
-                foreach (string name in new[] { EclipseMods.Category, EclipseMods.ToysCategory, EclipseMods.GamesCategory, EclipseMods.SkyCategory, EclipseMods.ToolsCategory })
+                foreach (string name in new[] { EclipseMods.Category, EclipseMods.ToysCategory, EclipseMods.GamesCategory, EclipseMods.WinterCategory, EclipseMods.SkyCategory, EclipseMods.ToolsCategory })
                 {
                     int category = Buttons.GetCategory(name);
                     if (category >= 0)
@@ -484,6 +484,7 @@ namespace Eclipse.Menu
 
         // The Eclipse model's lit look (Classes/Menu/EclipseLook.cs): the glowing edges and the shiny tiles
         public static bool disableEclipseGlow;
+        public static bool disableChristmasDecorations;
         public static bool disableEclipseShine;
 
         // ── Intro ───────────────────────────────────────────────────────────────

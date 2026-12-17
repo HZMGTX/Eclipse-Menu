@@ -74,6 +74,7 @@ namespace Eclipse.Menu
                 new ButtonInfo { buttonText = "Wrist Tools", method =() => CurrentCategoryName = "Wrist Tools", isTogglable = false, toolTip = "Opens the Wrist Tools: handy readouts and timers on your wrist.", legal = true},
                 new ButtonInfo { buttonText = "Space Sky", method =() => CurrentCategoryName = "Space Sky", isTogglable = false, toolTip = "Opens Space Sky: planets, moons and comets in your sky that only you can see.", legal = true},
                 new ButtonInfo { buttonText = "Space Games", method =() => CurrentCategoryName = "Space Games", isTogglable = false, toolTip = "Opens Space Games: mini-games to play on your own, with scores and best scores that only you can see.", legal = true},
+                new ButtonInfo { buttonText = "Cosmic Winter", method =() => CurrentCategoryName = "Cosmic Winter", isTogglable = false, toolTip = "Opens Cosmic Winter: snow, gifts, lights and other winter mods that only you can see.", legal = true},
 
                 new ButtonInfo { buttonText = "Movement Mods", method =() => CurrentCategoryName = "Movement Mods", isTogglable = false, toolTip = "Opens the movement mods."},
                 new ButtonInfo { buttonText = "Visual Mods", method =() => CurrentCategoryName = "Visual Mods", isTogglable = false, toolTip = "Opens the visual mods.", legal = true},
@@ -222,6 +223,7 @@ namespace Eclipse.Menu
                 new ButtonInfo { buttonText = "Disable Intro", enableMethod =() => disableIntro = true, disableMethod =() => disableIntro = false, toolTip = "Stops the Eclipse intro from playing when the game starts.", legal = true},
                 new ButtonInfo { buttonText = "Disable Eclipse Glow", enableMethod =() => disableEclipseGlow = true, disableMethod =() => disableEclipseGlow = false, toolTip = "Turns off the soft glow around the Eclipse menu's rims, corners and switches.", legal = true},
                 new ButtonInfo { buttonText = "Disable Eclipse Shine", enableMethod =() => disableEclipseShine = true, disableMethod =() => disableEclipseShine = false, toolTip = "Turns off the Eclipse menu's shiny, lit tiles and goes back to flat colours.", legal = true},
+                new ButtonInfo { buttonText = "Disable Christmas Decorations", enableMethod =() => disableChristmasDecorations = true, disableMethod =() => disableChristmasDecorations = false, toolTip = "Takes the snow, twinkling lights and falling snowflakes off the menu. They only show from December 1 to January 6.", legal = true},
                 ButtonHelper.CreateNumeric("Change Page Type", 1, 6, pageButtonType, Settings.ApplyPageType, toolTip: "Changes the type of page buttons. The Eclipse layouts keep their arrows along the bottom; type 2 puts the arrows in the list, so it uses the classic list.", legal: true),
                 ButtonHelper.CreateNumeric("Change Arrow Type", 0, arrowTypes.Length - 1, arrowType, Settings.ApplyArrowType, toolTip: "Changes the type of arrows on the page buttons.", legal: true),
                 ButtonHelper.CreateNumeric("Change Font Type", 0, 14, fontCycle, Settings.ApplyFontType, toolTip: "Changes the type of font.", legal: true),
@@ -3189,6 +3191,13 @@ namespace Eclipse.Menu
                 new ButtonInfo { buttonText = "Gravity Golf", method = EclipseMods.GravityGolf, disableMethod = EclipseMods.DisableGravityGolf, toolTip = "A hole with a little glowing flag appears on flat ground a few metres ahead, with a ball at your feet. Swing a hand through the ball to putt it and sink it in as few strokes as you can. A new hole follows each one, and your best is saved. Only you can see it.", legal = true},
                 new ButtonInfo { buttonText = "Constellation Connect", method = EclipseMods.ConstellationConnect, disableMethod = EclipseMods.DisableConstellationConnect, toolTip = "A real constellation appears in front of you. Touch its stars in order, the pulsing one next, to join them up as fast as you can. Your best time for each constellation is saved. Only you can see it.", legal = true},
                 new ButtonInfo { buttonText = "Star Bowling <color=grey>[</color><color=green>B</color><color=grey>]</color>", enableMethod = EclipseMods.ResetArcade, method = EclipseMods.StarBowling, disableMethod = EclipseMods.DisableStarBowling, toolTip = "Ten glowing pins stand on the ground about eight metres ahead. Hold B to take a ball in your right hand, then swing and let go to bowl it. A full ten-frame game with proper scoring, and your best score is saved. Only you can see it.", legal = true}
+            },
+
+            new[] // Cosmic Winter [68]
+            {
+                new ButtonInfo { buttonText = "Exit Cosmic Winter", method =() => CurrentCategoryName = "Main", isTogglable = false, toolTip = "Returns you back to the main page.", legal = true},
+                new ButtonInfo { buttonText = "Winter Surprise Me", overlapText = "Surprise Me", method =() => EclipseMods.SurpriseMe(EclipseMods.WinterCategory), isTogglable = false, toolTip = "Turns on a random Cosmic Winter mod you don't have on yet.", legal = true},
+                new ButtonInfo { buttonText = "Turn Off All Cosmic Winter", method =() => EclipseMods.TurnOffAllIn(EclipseMods.WinterCategory, "Every Cosmic Winter mod is off."), isTogglable = false, toolTip = "Turns off every Cosmic Winter mod that is on.", legal = true}
             }
         };
 
@@ -3260,7 +3269,8 @@ namespace Eclipse.Menu
             "Wrist Tools",
             "Recent Mods",
             "Space Sky",
-            "Space Games"
+            "Space Games",
+            "Cosmic Winter"
         };
 
         public static int _currentCategoryIndex;

@@ -3456,6 +3456,9 @@ exit 0";
             SpaceTheme("Solar Flare", Hex("FF4500"), Hex("FFC300"), Hex("160700"), Hex("2A0E02"), Hex("3A1604"), Hex("FFC300"), Hex("FF4500"), Hex("FFF1D6"), Hex("160700")),
             SpaceTheme("Moonstone", Hex("B8C6FF"), Hex("E0E7FF"), Hex("101425"), Hex("1B2140"), Hex("262E52"), Hex("E0E7FF"), Hex("B8C6FF"), Hex("EEF1FF"), Hex("101425")),
             SpaceTheme("Dark Matter", Hex("C04DFF"), Hex("FF4DB8"), Hex("07040C"), Hex("120A1C"), Hex("1E1230"), Hex("FF4DB8"), Hex("C04DFF"), Hex("F3E6FF"), Hex("07040C")),
+            SpaceTheme("Frostbite", Hex("7FDBFF"), Hex("E0F7FF"), Hex("06121C"), Hex("0C2233"), Hex("15324A"), Hex("E0F7FF"), Hex("7FDBFF"), Hex("EAF8FF"), Hex("06121C")),
+            SpaceTheme("Christmas", Hex("E63946"), Hex("FFD166"), Hex("0B2E1A"), Hex("123D24"), Hex("1C4D2E"), Hex("FFD166"), Hex("E63946"), Hex("F5FFF0"), Hex("0B2E1A")),
+            SpaceTheme("Candy Cane", Hex("E63946"), Hex("F1FAEE"), Hex("1A0508"), Hex("2E0A10"), Hex("43121A"), Hex("F1FAEE"), Hex("E63946"), Hex("FFF0F0"), Hex("1A0508")),
         };
 
         /// <summary>Index of the "Eclipse" theme, the menu's default.</summary>

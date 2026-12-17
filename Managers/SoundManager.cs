@@ -71,7 +71,9 @@ namespace Eclipse.Managers
                 { "Mine", "Audio/Menu/Buttons/mine.ogg" },
                 { "Sensation", "Audio/Menu/Buttons/sensation.ogg" },
                 { "Eclipse Tap", "Audio/Menu/Buttons/eclipse-tap.wav" },
-                { "Eclipse Chime", "Audio/Menu/Buttons/eclipse-chime.wav" }
+                { "Eclipse Chime", "Audio/Menu/Buttons/eclipse-chime.wav" },
+                { "Jingle Bell", "Audio/Menu/Buttons/eclipse-jingle.wav" },
+                { "Sleigh Bells", "Audio/Menu/Buttons/eclipse-sleighbells.wav" }
             },
 
             ["Menu"] = new Dictionary<string, object>
@@ -184,6 +186,29 @@ namespace Eclipse.Managers
                 ["Notifications"] = new Dictionary<string, object>
                 {
                     { "None", "Audio/Menu/Preset/Cosmic/notification.wav" },
+                }
+            },
+            ["Christmas"] = new Dictionary<string, object>
+            {
+                ["Buttons"] = new Dictionary<string, object>
+                {
+                    { "Default", "Audio/Menu/Preset/Christmas/click.wav" }
+                },
+                ["Menu"] = new Dictionary<string, object>
+                {
+                    { "Open", "Audio/Menu/Preset/Christmas/open.wav" },
+                    { "Close", "Audio/Menu/Preset/Christmas/close.wav" },
+                    { "Next", "Audio/Menu/Preset/Christmas/next.wav" },
+                    { "Previous", "Audio/Menu/Preset/Christmas/prev.wav" },
+                    { "Up", "Audio/Menu/Preset/Christmas/prev.wav" },
+                    { "Down", "Audio/Menu/Preset/Christmas/next.wav" },
+                    { "Select", "Audio/Menu/Preset/Christmas/select.wav" },
+                    { "Achievement", "Audio/Menu/Preset/Christmas/achievement.wav" },
+                    { "Return", "Audio/Menu/Preset/Christmas/back.wav" }
+                },
+                ["Notifications"] = new Dictionary<string, object>
+                {
+                    { "None", "Audio/Menu/Preset/Christmas/notification.wav" },
                 }
             },
             ["Soft Glass"] = new Dictionary<string, object>

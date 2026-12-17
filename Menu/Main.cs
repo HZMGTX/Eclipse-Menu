@@ -3081,6 +3081,8 @@ namespace Eclipse.Menu
                 EclipseMeshes.AnimatePress(menu);
             }
 
+            EclipseChristmas.Apply(menu, menuBackground);
+
             RecenterMenu();
 
             if (themeType == 48)
