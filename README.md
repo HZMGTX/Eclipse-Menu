@@ -54,13 +54,14 @@ Every one acts on you alone: how you move, or things only you can see. None of t
 
 **Eclipse Mods Colour** changes the colours they draw in: corona, moonlight, nebula, aurora, yours or rainbow.
 
-### Space Toys, Space Games, Space Sky, Wrist Tools and Space Movement
-Five more categories on the Eclipse tab. They act on you alone too.
+### Space Toys, Space Games, Space Sky, Cosmic Winter, Wrist Tools and Space Movement
+Six more categories on the Eclipse tab. They act on you alone too.
 
 | | |
 |---|---|
 | **Space Toys** | Mini Solar System, Planet Builder (both grips), Kite, Yo-yo (RG), Paper Planes (RT), Magic 8-Ball (shake your left hand), Space Dice (X), Glow Sticks (LG), Echo Ghost, Meteor Defense (B), Star Scope (LT), Snow Globe, Pinwheel, Moon Balloon, Boomerang Star (A), Fidget Spinner, Slinky, Lava Lamp, Spinning Top (Y), Star Hourglass, Spirograph, Pocket Storm, Newton's Cradle, Keepy-Uppy |
 | **Space Games** | Ring Run (A), Asteroid Dodge, Comet Squash, Simon Stars, Target Pop, Gravity Golf, Constellation Connect, Star Bowling (B). Each keeps your best score |
+| **Cosmic Winter** | Snowfall, Snowball Fight (RT), Snowman Builder (X), Frosty Breath, Icicle Hands, Frost Trail, Blizzard (hold B), Winter Aurora, Gift Drop, String Lights, Candy Cane Wand (LG), Star Topper, Sleigh Ride, Jingle Hands, Holiday Countdown, Ornament Toss (A) |
 | **Space Sky** | Ringed Planet, Twin Moons, Space Station, Satellites, Comet Flyby, Galaxy Band, Rocket Launches, Nebula Sky, Binary Stars, Asteroid Belt, Spiral Galaxy, Pulsar Star, Starship Fleet, Black Hole Horizon, Space Whale |
 | **Wrist Tools** | Battery Meter, Coordinates, Hand Speed, Measuring Tape, Mic Meter, Ping Alarm, Break Reminder, Countdown Timer (X), Lap Timer (A), Waypoint (B), Jump Height, Air Time, Room Card, Tap Counter, G-Force Meter, Speed Graph, World Clock, Spirit Level, Head Height, Room Timer |
 | **Space Movement** | Charge Jump (LT), Zipline (RT, ride with RG), Air Strafe, Orbit Mode (RG), Gravity Well (Y), Wall Slide, Moon Zone (X), Comet Jab (B), Star Stroke (A) |
@@ -71,12 +72,13 @@ Five more categories on the Eclipse tab. They act on you alone too.
 - **Dashboard:** live cards for your FPS, ping, room, the time and how many mods you have on.
 - **Quick Wheel:** hold your left stick click for a wheel of your favourite mods, move your right hand toward one and let go to switch it.
 - **Recent Mods** on the Home tab: the last 12 mods you switched, newest first.
-- **18 space themes:** Eclipse, Solar Corona, Blood Moon, Lunar Silver, Aurora Night, Nebula Pink, Deep Space, Starlight, Comet Ice, Supernova, Pulsar, Event Horizon, Mars Dust, Neptune, Cosmic Latte (a light one), Solar Flare, Moonstone and Dark Matter. **Random Theme** picks one for you.
-- **3 new sound packs:** Eclipse, Cosmic and Soft Glass.
+- **21 themes:** Eclipse, Solar Corona, Blood Moon, Lunar Silver, Aurora Night, Nebula Pink, Deep Space, Starlight, Comet Ice, Supernova, Pulsar, Event Horizon, Mars Dust, Neptune, Cosmic Latte (a light one), Solar Flare, Moonstone, Dark Matter, Christmas, Frostbite and Candy Cane. **Random Theme** picks one for you.
+- **A Christmas look** from December 1 to January 6: snow, twinkling lights and falling snowflakes on the menu (Disable Christmas Decorations turns it off).
+- **4 new sound packs:** Eclipse, Cosmic, Christmas and Soft Glass.
 - **Card notifications** in the menu's colours (Classic Notifications brings back the plain lines).
 - **Pointer styles:** star, ring, comet or the classic orb.
 - **An intro** when the game starts (Disable Intro turns it off).
-- **21 new achievements** and a **What's New** page.
+- **23 new achievements** and a **What's New** page.
 
 ## Credits
 

@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.4.0 — 2026-12-17
+
+- **Works with the December Gorilla Tag updates,** including the patch from December 16.
+- **Anti Crash** now also stops a fake arcade game state that could freeze your game, and limits slingshot impact effects so a flood of them can't lag you.
+- **A Christmas look:** from December 1 to January 6 the menu has snow along its top, a string of twinkling lights and a little falling snow. **Disable Christmas Decorations** in Menu Settings takes them off.
+- **Cosmic Winter, a new category (16):**
+  - **Snowfall:** gentle snow falls all around you and settles on the ground.
+  - **Snowball Fight (RT):** throw snowballs that burst into a puff of snow.
+  - **Snowman Builder (X):** build up to five snowmen, with hats, scarves and carrot noses.
+  - **Frosty Breath**, **Icicle Hands** and **Frost Trail**: misty breath, icicles hanging from your hands, and a line of frost behind you.
+  - **Blizzard (hold B):** a swirling snowstorm that thickens the longer you hold.
+  - **Winter Aurora:** green and violet curtains rippling high in the sky.
+  - **Gift Drop**, **String Lights**, **Candy Cane Wand (LG)**, **Star Topper**, **Sleigh Ride**, **Jingle Hands**, **Holiday Countdown** and **Ornament Toss (A)**.
+- **3 new themes:** Christmas, Frostbite and Candy Cane.
+- **A Christmas sound pack** made of bells, and two new button sounds: Jingle Bell and Sleigh Bells.
+- **2 new achievements:** Snow Day and Gift Giver.
+- Surprise Me, Turn Off All and Mod of the Day work with Cosmic Winter too.
+
+As always, everything new acts on you alone and sends nothing over the network.
+
 ## 1.3.0 — 2026-10-30
 
 - **Space Games, a new category:** eight mini-games to play on your own, each with a scoreboard and a best score that's kept between sessions.
