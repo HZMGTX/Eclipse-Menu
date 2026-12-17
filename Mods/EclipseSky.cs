@@ -67,11 +67,14 @@ namespace Eclipse.Mods
         /// <summary>Puts your camera's view distance back once no Space Sky mod is on.</summary>
         private static void SkyReleaseFarClip()
         {
-            int category = Buttons.GetCategory(SkyCategory);
-            if (category >= 0)
-                foreach (ButtonInfo button in Buttons.buttons[category])
-                    if (button.enabled && button.isTogglable)
-                        return;
+            foreach (string name in new[] { SkyCategory, WinterCategory })
+            {
+                int category = Buttons.GetCategory(name);
+                if (category >= 0)
+                    foreach (ButtonInfo button in Buttons.buttons[category])
+                        if (button.enabled && button.isTogglable)
+                            return;
+            }
 
             if (skyFarClipCamera != null && skyFarClipBefore > 0f)
                 skyFarClipCamera.farClipPlane = skyFarClipBefore;
