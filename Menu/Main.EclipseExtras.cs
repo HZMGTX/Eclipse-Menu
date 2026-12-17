@@ -40,6 +40,45 @@ namespace Eclipse.Menu
     /// </summary>
     public partial class Main
     {
+        private static int physicsLayer = -1;
+
+        public static int PhysicsLayer
+        {
+            get
+            {
+                if (physicsLayer >= 0)
+                    return physicsLayer;
+
+                GorillaLocomotion.GTPlayer player = GorillaLocomotion.GTPlayer.Instance;
+                if (player == null)
+                    return 3;
+
+                int environmentMask = player.locomotionEnabledLayers.value;
+                int[] avoid = { 8, 10, 11, 13, 14, 15, 18 };
+                int bestLayer = 3, bestScore = int.MinValue;
+                for (int candidate = 0; candidate < 32; candidate++)
+                {
+                    if (candidate == 5 || candidate == 19 || candidate == 22) continue;
+                    if (candidate != 0 && string.IsNullOrEmpty(LayerMask.LayerToName(candidate))) continue;
+
+                    int score = 0;
+                    for (int environment = 0; environment < 32; environment++)
+                        if ((environmentMask & (1 << environment)) != 0 && Physics.GetIgnoreLayerCollision(candidate, environment))
+                            score -= 1000;
+
+                    if ((environmentMask & (1 << candidate)) == 0) score += 20;
+                    foreach (int layer in avoid)
+                        if (Physics.GetIgnoreLayerCollision(candidate, layer)) score += 3;
+
+                    if (score <= bestScore) continue;
+                    bestScore = score;
+                    bestLayer = candidate;
+                }
+
+                return physicsLayer = bestLayer;
+            }
+        }
+
         // ── Achievements ────────────────────────────────────────────────────────
 
         private static readonly HashSet<string> eclipseTabsVisited = new HashSet<string>();

@@ -121,24 +121,6 @@
     <Reference Include="Unity.Cinemachine">
       <HintPath>$(ManagedGameRefs)\Unity.Cinemachine.dll</HintPath>
     </Reference>
-    <Reference Include="Fusion.Common">
-      <HintPath>$(ManagedGameRefs)\Fusion.Common.dll</HintPath>
-    </Reference>
-    <Reference Include="Fusion.Log">
-      <HintPath>$(ManagedGameRefs)\Fusion.Log.dll</HintPath>
-    </Reference>
-    <Reference Include="Fusion.Realtime">
-      <HintPath>$(ManagedGameRefs)\Fusion.Realtime.dll</HintPath>
-    </Reference>
-    <Reference Include="Fusion.Runtime">
-      <HintPath>$(ManagedGameRefs)\Fusion.Runtime.dll</HintPath>
-    </Reference>
-    <Reference Include="Fusion.Sockets">
-      <HintPath>$(ManagedGameRefs)\Fusion.Sockets.dll</HintPath>
-    </Reference>
-    <Reference Include="Fusion.Unity">
-      <HintPath>$(ManagedGameRefs)\Fusion.Unity.dll</HintPath>
-    </Reference>
     <Reference Include="geometry3Sharp">
       <HintPath>$(ManagedGameRefs)\geometry3Sharp.dll</HintPath>
     </Reference>
@@ -199,9 +181,6 @@
     <Reference Include="MonoMod.Utils">
       <HintPath>$(CoreGameRefs)\MonoMod.Utils.dll</HintPath>
     </Reference>
-    <Reference Include="NanoSockets">
-      <HintPath>$(ManagedGameRefs)\NanoSockets.dll</HintPath>
-    </Reference>
     <Reference Include="NavMeshComponents">
       <HintPath>$(ManagedGameRefs)\NavMeshComponents.dll</HintPath>
     </Reference>
@@ -246,9 +225,6 @@
     </Reference>
     <Reference Include="PhotonVoice.API" Publicize="true">
       <HintPath>$(ManagedGameRefs)\PhotonVoice.API.dll</HintPath>
-    </Reference>
-    <Reference Include="PhotonVoice.Fusion" Publicize="true">
-      <HintPath>$(ManagedGameRefs)\PhotonVoice.Fusion.dll</HintPath>
     </Reference>
     <Reference Include="PhotonVoice.PUN" Publicize="true">
       <HintPath>$(ManagedGameRefs)\PhotonVoice.PUN.dll</HintPath>

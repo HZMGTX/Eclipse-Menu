@@ -3544,7 +3544,7 @@ namespace Eclipse.Menu
                             {
                                 GameObject collision = new GameObject("Collision");
                                 collision.transform.SetParent(gameObject.transform, false);
-                                collision.layer = 3;
+                                collision.layer = PhysicsLayer;
                                 collision.AddComponent<BoxCollider>();
                             }
 
@@ -3569,7 +3569,7 @@ namespace Eclipse.Menu
                         {
                             GameObject collision = new GameObject("Collision");
                             collision.transform.SetParent(menuBackground.transform, false);
-                            collision.layer = 3;
+                            collision.layer = PhysicsLayer;
                             collision.AddComponent<BoxCollider>();
                         }
 

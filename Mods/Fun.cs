@@ -2571,7 +2571,7 @@ namespace Eclipse.Mods
                 dropBoard = CoroutineManager.instance.StartCoroutine(EnableRig());
             }
 
-            FreeHoverboardManager.instance.SendDropBoardRPC(position, rotation, velocity, avelocity, boardColor);
+            FreeHoverboardManager.instance.SendDropBoardRPC(position, rotation, velocity, avelocity, boardColor, VRRig.LocalRig.transform.lossyScale, 0);
             RPCProtection();
         }
 
@@ -2901,7 +2901,7 @@ Piece Name: {gunTarget.name}";
 
             HoverboardVisual hoverboardVisual = VRRig.LocalRig.hoverboardVisual;
 
-            hoverboardVisual.SetIsHeld(true, hoverboardVisual.NominalParentTransform.InverseTransformPoint(HoverboardPos), hoverboardVisual.NominalParentTransform.InverseTransformRotation(HoverboardRotation), color);
+            hoverboardVisual.SetIsHeld(true, hoverboardVisual.NominalParentTransform.InverseTransformPoint(HoverboardPos), hoverboardVisual.NominalParentTransform.InverseTransformRotation(HoverboardRotation), color, 0);
             GTPlayer.Instance.SetHoverActive(false);
 
             hoverboardVisual.interpolatedLocalPosition = hoverboardVisual.NominalLocalPosition;
@@ -3029,7 +3029,7 @@ Piece Name: {gunTarget.name}";
             {
                 float h = Time.frameCount / 180f % 1f;
                 Color rgbColor = Color.HSVToRGB(h, 1f, 1f);
-                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, VRRig.LocalRig.hoverboardVisual.NominalLocalRotation, rgbColor);
+                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, VRRig.LocalRig.hoverboardVisual.NominalLocalRotation, rgbColor, 0);
             }
         }
 
@@ -3046,14 +3046,14 @@ Piece Name: {gunTarget.name}";
                 }
 
                 Color rgbColor = flashColor ? Color.white : Color.black;
-                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, VRRig.LocalRig.hoverboardVisual.NominalLocalRotation, rgbColor);
+                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, VRRig.LocalRig.hoverboardVisual.NominalLocalRotation, rgbColor, 0);
             }
         }
 
         public static void RandomHoverboard()
         {
             if (VRRig.LocalRig.hoverboardVisual != null && VRRig.LocalRig.hoverboardVisual.IsHeld)
-                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, VRRig.LocalRig.hoverboardVisual.NominalLocalRotation, RandomColor());
+                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, VRRig.LocalRig.hoverboardVisual.NominalLocalRotation, RandomColor(), 0);
         }
 
         public static void ModifyGliderSpeed(float pullUpLiftBonus, float dragVsSpeedDragFactor)
@@ -3355,7 +3355,7 @@ Piece Name: {gunTarget.name}";
 
                     GameObject bugSpamObject = new GameObject("Eclipse_BugSpamObject");
                     bugSpamObject.transform.localScale = Vector3.one * 0.2f;
-                    bugSpamObject.layer = 3;
+                    bugSpamObject.layer = PhysicsLayer;
 
                     if (Buttons.GetIndex("Bug Colliders").enabled)
                     {
@@ -3399,7 +3399,7 @@ Piece Name: {gunTarget.name}";
 
                 GameObject cameraSpamObject = new GameObject("Eclipse_CameraSpamObject");
                 cameraSpamObject.transform.localScale = Vector3.one * 0.2f;
-                cameraSpamObject.layer = 3;
+                cameraSpamObject.layer = PhysicsLayer;
 
                 if (Buttons.GetIndex("Bug Colliders").enabled)
                 {
@@ -3470,7 +3470,7 @@ Piece Name: {gunTarget.name}";
 
                             GameObject bugSpamObject = new GameObject("Eclipse_BugSpamObject");
                             bugSpamObject.transform.localScale = Vector3.one * 0.2f;
-                            bugSpamObject.layer = 3;
+                            bugSpamObject.layer = PhysicsLayer;
 
                             if (Buttons.GetIndex("Bug Colliders").enabled)
                             {
@@ -3507,7 +3507,7 @@ Piece Name: {gunTarget.name}";
 
                             GameObject bugSpamObject = new GameObject("Eclipse_FireflySpamObject");
                             bugSpamObject.transform.localScale = Vector3.one * 0.2f;
-                            bugSpamObject.layer = 3;
+                            bugSpamObject.layer = PhysicsLayer;
 
                             if (Buttons.GetIndex("Bug Colliders").enabled)
                             {
@@ -3545,7 +3545,7 @@ Piece Name: {gunTarget.name}";
 
                             GameObject cameraSpamObject = new GameObject("Eclipse_CameraSpamObject");
                             cameraSpamObject.transform.localScale = Vector3.one * 0.2f;
-                            cameraSpamObject.layer = 3;
+                            cameraSpamObject.layer = PhysicsLayer;
 
                             if (Buttons.GetIndex("Bug Colliders").enabled)
                             {
@@ -3589,7 +3589,7 @@ Piece Name: {gunTarget.name}";
 
                             GameObject cameraSpamObject = new GameObject("Eclipse_CameraSpamObject");
                             cameraSpamObject.transform.localScale = Vector3.one * 0.2f;
-                            cameraSpamObject.layer = 3;
+                            cameraSpamObject.layer = PhysicsLayer;
 
                             if (Buttons.GetIndex("Bug Colliders").enabled)
                             {
@@ -3879,7 +3879,7 @@ Piece Name: {gunTarget.name}";
                 {
                     GameObject bugSpamObject = new GameObject("Eclipse_BugSpamObject");
                     bugSpamObject.transform.localScale = Vector3.one * 0.2f;
-                    bugSpamObject.layer = 3;
+                    bugSpamObject.layer = PhysicsLayer;
 
                     if (Buttons.GetIndex("Bug Colliders").enabled)
                     {
@@ -3960,7 +3960,7 @@ Piece Name: {gunTarget.name}";
 
                     GameObject bugSpamObject = new GameObject("Eclipse_BugSpamObject");
                     bugSpamObject.transform.localScale = Vector3.one * 0.2f;
-                    bugSpamObject.layer = 3;
+                    bugSpamObject.layer = PhysicsLayer;
 
                     if (Buttons.GetIndex("Bug Colliders").enabled)
                     {
@@ -5192,7 +5192,7 @@ Piece Name: {gunTarget.name}";
         public static void SpazHoverboard()
         {
             if (VRRig.LocalRig.hoverboardVisual != null && VRRig.LocalRig.hoverboardVisual.IsHeld)
-                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, RandomQuaternion(), RandomColor());
+                VRRig.LocalRig.hoverboardVisual.SetIsHeld(VRRig.LocalRig.hoverboardVisual.IsLeftHanded, VRRig.LocalRig.hoverboardVisual.NominalLocalPosition, RandomQuaternion(), RandomColor(), 0);
         }
 
         public static void OrbitObject(string objectName, float offset = 0)
@@ -6003,7 +6003,7 @@ Piece Name: {gunTarget.name}";
 
             HoverboardVisual hoverboardVisual = VRRig.LocalRig.hoverboardVisual;
 
-            hoverboardVisual.SetIsHeld(true, hoverboardVisual.NominalParentTransform.InverseTransformPoint(HoverboardPos), hoverboardVisual.NominalParentTransform.InverseTransformRotation(HoverboardRotation), VRRig.LocalRig.playerColor);
+            hoverboardVisual.SetIsHeld(true, hoverboardVisual.NominalParentTransform.InverseTransformPoint(HoverboardPos), hoverboardVisual.NominalParentTransform.InverseTransformRotation(HoverboardRotation), VRRig.LocalRig.playerColor, 0);
 
             hoverboardVisual.interpolatedLocalPosition = hoverboardVisual.NominalLocalPosition;
             hoverboardVisual.interpolatedLocalRotation = hoverboardVisual.NominalLocalRotation;
